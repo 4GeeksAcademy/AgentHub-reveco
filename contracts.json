@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "client": "Nordic Retail Group",
+    "agent": "SalesBot Pro",
+    "skillsContracted": [
+      { "name": "Navegación web", "price": 49.0 },
+      { "name": "Gestión de calendarios", "price": 29.0 }
+    ],
+    "startDate": "2026-01-10",
+    "endDate": "2026-07-10",
+    "totalPaid": 468.0,
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "client": "BlueWave Technologies",
+    "agent": "DocuMind",
+    "skillsContracted": [
+      { "name": "Lectura de documentos", "price": 39.0 },
+      { "name": "Análisis de datos", "price": 59.0 }
+    ],
+    "startDate": "2026-03-01",
+    "endDate": "2026-09-01",
+    "totalPaid": 588.0,
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "client": "HealthPlus Clinics",
+    "agent": "InboxAssist",
+    "skillsContracted": [
+      { "name": "Envío de emails", "price": 25.0 },
+      { "name": "Lectura de documentos", "price": 39.0 }
+    ],
+    "startDate": "2025-11-15",
+    "endDate": "2026-05-15",
+    "totalPaid": 384.0,
+    "status": "expired"
+  },
+  {
+    "id": 4,
+    "client": "RetailSys Corp",
+    "agent": "SchedulerAI",
+    "skillsContracted": [
+      { "name": "Gestión de calendarios", "price": 29.0 }
+    ],
+    "startDate": "2026-02-01",
+    "endDate": "2026-05-01",
+    "totalPaid": 87.0,
+    "status": "cancelled"
+  },
+  {
+    "id": 5,
+    "client": "LogiTrans S.A.",
+    "agent": "DataScout",
+    "skillsContracted": [
+      { "name": "Navegación web", "price": 49.0 },
+      { "name": "Análisis de datos", "price": 59.0 }
+    ],
+    "startDate": "2026-06-01",
+    "endDate": "2026-12-01",
+    "totalPaid": 108.0,
+    "status": "active"
+  }
+]

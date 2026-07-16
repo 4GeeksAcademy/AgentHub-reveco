@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2026-07-14T09:32:11",
+    "agentName": "SalesBot Pro",
+    "errorType": "Timeout",
+    "severity": "medium",
+    "description": "El agente no recibió respuesta del sitio web objetivo en 30 segundos.",
+    "resolved": false
+  },
+  {
+    "id": 2,
+    "timestamp": "2026-07-13T22:10:05",
+    "agentName": "InboxAssist",
+    "errorType": "Fallo de autenticación",
+    "severity": "high",
+    "description": "El token de acceso al correo del cliente expiró y no pudo renovarse automáticamente.",
+    "resolved": false
+  },
+  {
+    "id": 3,
+    "timestamp": "2026-07-12T14:05:44",
+    "agentName": "DocuMind",
+    "errorType": "Error de parseo",
+    "severity": "low",
+    "description": "No se pudo extraer texto de un PDF escaneado sin capa OCR.",
+    "resolved": true
+  },
+  {
+    "id": 4,
+    "timestamp": "2026-07-11T08:15:30",
+    "agentName": "DataScout",
+    "errorType": "Límite de rate excedido",
+    "severity": "medium",
+    "description": "Se alcanzó el límite de solicitudes permitidas por el sitio web consultado.",
+    "resolved": true
+  },
+  {
+    "id": 5,
+    "timestamp": "2026-07-10T19:47:02",
+    "agentName": "SchedulerAI",
+    "errorType": "Conflicto de calendario",
+    "severity": "low",
+    "description": "Se intentó agendar un evento sobre un horario ya ocupado.",
+    "resolved": true
+  },
+  {
+    "id": 6,
+    "timestamp": "2026-07-09T03:22:18",
+    "agentName": "InboxAssist",
+    "errorType": "Timeout",
+    "severity": "medium",
+    "description": "El servidor de correo no respondió durante el envío de un mensaje.",
+    "resolved": false
+  },
+  {
+    "id": 7,
+    "timestamp": "2026-07-08T11:58:59",
+    "agentName": "SalesBot Pro",
+    "errorType": "Error crítico",
+    "severity": "critical",
+    "description": "El agente se detuvo inesperadamente durante una sesión activa con un lead.",
+    "resolved": false
+  }
+]

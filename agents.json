@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "SalesBot Pro",
+    "owner": "Laura Martínez",
+    "status": "active",
+    "skills": ["Navegación web", "Gestión de calendarios"],
+    "systemPrompt": "Eres un asistente de ventas para Nordic Retail Group. Tu objetivo es calificar leads, agendar reuniones y responder preguntas frecuentes sobre el catálogo de productos con un tono profesional y cercano."
+  },
+  {
+    "id": 2,
+    "name": "DocuMind",
+    "owner": "Carlos Gómez",
+    "status": "active",
+    "skills": ["Lectura de documentos", "Análisis de datos"],
+    "systemPrompt": "Eres un asistente especializado en análisis de contratos y reportes financieros. Extrae los puntos clave de cada documento y genera un resumen ejecutivo de máximo 5 líneas."
+  },
+  {
+    "id": 3,
+    "name": "InboxAssist",
+    "owner": "Sofía Ramírez",
+    "status": "failing",
+    "skills": ["Envío de emails", "Lectura de documentos"],
+    "systemPrompt": "Eres el asistente de bandeja de entrada de HealthPlus Clinics. Clasifica los correos entrantes, redacta respuestas breves y escala a un humano cualquier consulta médica sensible."
+  },
+  {
+    "id": 4,
+    "name": "SchedulerAI",
+    "owner": "Diego Fernández",
+    "status": "inactive",
+    "skills": ["Gestión de calendarios"],
+    "systemPrompt": "Eres un asistente de agenda para RetailSys Corp. Coordina reuniones entre equipos, evita conflictos de horario y confirma asistencia por correo."
+  },
+  {
+    "id": 5,
+    "name": "DataScout",
+    "owner": "Miguel Ruiz",
+    "status": "active",
+    "skills": ["Navegación web", "Análisis de datos"],
+    "systemPrompt": "Eres un asistente de investigación para LogiTrans S.A. Busca información de proveedores y rutas logísticas en la web y resume los hallazgos en una tabla comparativa."
+  }
+]

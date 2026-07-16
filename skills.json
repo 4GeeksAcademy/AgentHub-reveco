@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Navegación web",
+    "description": "Permite al agente buscar y extraer información de sitios web en tiempo real.",
+    "agentsEnabled": 2
+  },
+  {
+    "id": 2,
+    "name": "Lectura de documentos",
+    "description": "Permite procesar y resumir archivos PDF, Word y hojas de cálculo.",
+    "agentsEnabled": 2
+  },
+  {
+    "id": 3,
+    "name": "Gestión de calendarios",
+    "description": "Permite programar, mover y cancelar eventos en calendarios conectados.",
+    "agentsEnabled": 2
+  },
+  {
+    "id": 4,
+    "name": "Envío de emails",
+    "description": "Permite redactar y enviar correos en nombre del usuario.",
+    "agentsEnabled": 1
+  },
+  {
+    "id": 5,
+    "name": "Análisis de datos",
+    "description": "Permite generar reportes y visualizaciones a partir de conjuntos de datos.",
+    "agentsEnabled": 2
+  }
+]

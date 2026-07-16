@@ -1,0 +1,15 @@
+{
+  "totalRevenue": 48250.0,
+  "totalLossFromDiscounts": 3120.5,
+  "activeAgentsCount": 37,
+  "failingAgentsCount": 4,
+  "weeklyActivity": [
+    { "day": "Lun", "value": 120 },
+    { "day": "Mar", "value": 98 },
+    { "day": "Mié", "value": 145 },
+    { "day": "Jue", "value": 132 },
+    { "day": "Vie", "value": 160 },
+    { "day": "Sáb", "value": 74 },
+    { "day": "Dom", "value": 52 }
+  ]
+}

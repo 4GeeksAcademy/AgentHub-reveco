@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Laura Martínez",
+    "email": "laura.martinez@nordicretail.com",
+    "company": "Nordic Retail Group",
+    "plan": "Enterprise",
+    "status": "active",
+    "joinedAt": "2025-09-12"
+  },
+  {
+    "id": 2,
+    "name": "Carlos Gómez",
+    "email": "carlos.gomez@bluewavetech.com",
+    "company": "BlueWave Technologies",
+    "plan": "Pro",
+    "status": "active",
+    "joinedAt": "2025-11-03"
+  },
+  {
+    "id": 3,
+    "name": "Ana Torres",
+    "email": "ana.torres@fintrackapp.com",
+    "company": "FinTrack App",
+    "plan": "Free",
+    "status": "inactive",
+    "joinedAt": "2026-02-20"
+  },
+  {
+    "id": 4,
+    "name": "Diego Fernández",
+    "email": "diego.fernandez@retailsys.com",
+    "company": "RetailSys Corp",
+    "plan": "Pro",
+    "status": "suspended",
+    "joinedAt": "2025-12-08"
+  },
+  {
+    "id": 5,
+    "name": "Sofía Ramírez",
+    "email": "sofia.ramirez@healthplusclinics.com",
+    "company": "HealthPlus Clinics",
+    "plan": "Enterprise",
+    "status": "active",
+    "joinedAt": "2025-08-27"
+  },
+  {
+    "id": 6,
+    "name": "Miguel Ruiz",
+    "email": "miguel.ruiz@logitranssa.com",
+    "company": "LogiTrans S.A.",
+    "plan": "Free",
+    "status": "active",
+    "joinedAt": "2026-06-01"
+  }
+]
