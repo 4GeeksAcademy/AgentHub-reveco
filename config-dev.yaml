@@ -1,0 +1,55 @@
+project:
+  name: agenthub-admin-panel
+  type: static-prototype
+  description: Prototipo HTML del panel de administración de AgentHub
+
+stack:
+  markup: html5
+  styling:
+    framework: tailwindcss
+    delivery: cdn
+    custom_css: false
+    inline_styles: false
+  scripting:
+    language: javascript
+    type: vanilla
+    frameworks: none
+    libraries: none
+
+constraints:
+  backend: none
+  api_calls: none
+  data: hardcoded
+  build_tools: none
+
+structure:
+  entry: index.html
+  approach: single-file-or-linked-per-section
+  sections:
+    - dashboard
+    - gestion-usuarios
+    - gestion-agentes
+    - skills
+    - contrataciones
+    - log-errores
+
+environment:
+  recommended: github-codespaces
+  alternative: local-clone
+
+repository:
+  template: https://github.com/4GeeksAcademy/html-hello
+  workflow:
+    - fork
+    - create-own-repo
+    - update-remote
+    - commit-context-design-config
+    - commit-specs-md
+    - generate-stitch-visual
+    - commit-html
+
+deliverables:
+  - context.md
+  - design.md
+  - SPECS.md
+  - index.html
